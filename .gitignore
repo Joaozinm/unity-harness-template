@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Memory (Claude writes here — personal, not for sharing)
+memory/*
+!memory/.gitkeep
+
+# Editor
+.vscode/
+.idea/
+*.swp
